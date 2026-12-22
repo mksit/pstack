@@ -13,6 +13,7 @@
    - **Changes.** The files to change, in order, per the **sequence-verifiable-units** principle skill. Split them by PR when there are several.
    - **Checks.** The repo's own checks, enough to prove the change and no more (**principle-prove-it-works**).
    - **Open questions.** Each with your pick.
+   - **Record.** The rules for whoever builds this, who won't have this playbook open. One commit per item in **Changes**, its message naming the issue, the item, and the check's result. Find the next item from the issue and `git log`, not from memory. A change to the design needs the user's go, then a comment on the issue.
 5. Fan out one goldfish per lens with the **swarm** skill, run locally so each can read the doc. For a single PR or a run, spawn one goldfish for all three lenses. Each is a read-only general-purpose subagent, not `poteto-agent`, using your configured judgment and prose model (default `claude-opus-5-5-xhigh-fast`). Pick each subagent's reasoning level for the job, per the Subagents section. With no subagent tool, say the goldfish review did not run.
    - **Design.** Where a simpler design meets the goal, where the design breaks and the input or state that breaks it, and where it goes past the request.
    - **Code.** Where the repo already has a way to do this, and where the doc is wrong about the code.
@@ -23,6 +24,7 @@
    > Review this design doc against the repo through your lens. Read only. Do not edit files or run the doc's checks. Cite a `file:line`, a line of the doc, or a line of the request for each finding. Leave out any risk you cannot cite. No findings is a valid result.
 
 6. Check each finding at its citation. Fix the doc for the ones that hold and drop the rest with a reason. Run one round. Only a new design gets fresh goldfish.
-7. Hand back the doc and stop. On the user's explicit go, run the matching playbook. The doc stands in for its design steps and is the brief for the subagent that writes the code. If the design has to change, stop and ask again.
+7. Hand back the doc and stop. Name the issue it will go in, new or existing, and say whether the repo is public. The user's explicit go covers the change, that issue, and comments on it. It does not cover a push, a PR, or a merge.
+8. On the go, publish the doc as a new issue, or below the text of the issue the user named. Keep it as a file when the repo has no issue tracker, the user declines the issue, or a session override skipped the go. This playbook ends here. The matching playbook owns the rest. The doc stands in for its design steps and is the brief for the subagent that writes the code.
 
 **Reply:** the doc path, the design in a few sentences, each goldfish finding and what you did with it, the open questions, and what stays unproven.

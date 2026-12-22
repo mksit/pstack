@@ -94,7 +94,7 @@ Writing the tutorial first forces the caller's view. You describe the API to a h
 
 ## Plan after the design settles
 
-pstack has no planning skill, on purpose. Before a large change, `/poteto-mode` runs the [Elephant-goldfish plan playbook](../../skills/poteto-mode/playbooks/elephant-goldfish-plan.md) and waits for your go. It writes a design doc, and fresh subagents called goldfish review it against the repo and cite a line for each finding. A risk they can't cite is left out.
+pstack has no planning skill, on purpose. Before a large change, `/poteto-mode` runs the [Elephant-goldfish plan playbook](../../skills/poteto-mode/playbooks/elephant-goldfish-plan.md) and waits for your go. It writes a design doc, and fresh subagents called goldfish review it against the repo and cite a line for each finding. A risk they can't cite is left out. On your go, the doc becomes an issue.
 
 When you want a plan that spans several PRs, ask for it once the design is settled:
 
