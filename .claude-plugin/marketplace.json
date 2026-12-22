@@ -1,0 +1,7 @@
+{
+  "name": "mksit-pstack",
+  "owner": { "name": "mksit" },
+  "plugins": [
+    { "name": "pstack", "source": "./" }
+  ]
+}
