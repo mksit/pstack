@@ -20,7 +20,7 @@ if [ "$1" = switch ]; then
 fi
 
 [ -e "$mode_path" ] || exit 0
-echo "poteto-mode is still on. If you have lost track of its rules, reread $CLAUDE_PLUGIN_ROOT/skills/poteto-mode/SKILL.md. A casual question needs no playbook."
+echo "poteto-mode is on. If you lost its rules, reread $CLAUDE_PLUGIN_ROOT/skills/poteto-mode/SKILL.md."
 if [ "$1" = compacted ]; then
-	echo "The context was just compacted. Reread the current playbook and the todolist, or its .todo.md file, before you go on."
+	echo "Context was compacted. Reread the Playbooks section of poteto-mode, the current playbook, and the todolist."
 fi
