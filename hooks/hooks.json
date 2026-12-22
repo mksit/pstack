@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "UserPromptExpansion": [
+      {
+        "matcher": "^pstack:poteto-mode$",
+        "hooks": [{ "type": "command", "command": "bash", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/poteto-mode.sh", "switch"] }]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [{ "type": "command", "command": "bash", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/poteto-mode.sh", "remind"] }]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [{ "type": "command", "command": "bash", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/poteto-mode.sh", "compacted"] }]
+      }
+    ]
+  }
+}
